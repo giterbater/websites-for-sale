@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Rivera — Product Designer &amp; Creative Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        body { font-family: 'Inter', system_ui, sans-serif; }
+        .font-display { font-family: 'Space Grotesk', system_ui, sans-serif; font-weight: 600; }
+        
+        .nav-scrolled { background: rgba(255,255,255,0.95); backdrop-filter: blur(12px); }
+        
+        .work-card {
+            transition: transform 0.2s cubic-bezier(0.4,0,0.2,1), box-shadow .2s ease;
+        }
+        .work-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        
+        .nav-link { transition: color .1s ease; }
+        .nav-link:hover { color: #18181b; }
+        
+        .section-title {
+            font-size: 3rem;
+            line-height: 1;
+            font-weight: 700;
+            letter-spacing: -0.04em;
+        }
+
+        .pill {
+            font-size: 0.65rem;
+            padding: 1px 9px;
+            border-radius: 9999px;
+            background: #f4f4f5;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-900">
+    <!-- NAV -->
+    <nav id="nav" class="fixed top-0 inset-x-0 z-50 bg-white border-b">
+        <div class="max-w-screen-xl mx-auto px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-x-3">
+                <div class="w-8 h-8 bg-zinc-900 rounded-2xl flex items-center justify-center">
+                    <span class="text-white font-display text-lg tracking-tighter">AR</span>
+                </div>
+                <div class="font-semibold tracking-tight text-xl">Alex Rivera</div>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                <a href="#work" class="nav-link text-zinc-600">Work</a>
+                <a href="#services" class="nav-link text-zinc-600">Services</a>
+                <a href="#process" class="nav-link text-zinc-600">Process</a>
+                <a href="#about" class="nav-link text-zinc-600">About</a>
+            </div>
+            
+            <div class="flex items-center gap-x-3">
+                <a href="#contact" class="px-6 py-2 text-sm font-semibold border border-zinc-900 hover:bg-zinc-900 hover:text-white rounded-3xl transition">Book a call</a>
+                <button id="mbtn" class="md:hidden w-10 h-10 flex items-center justify-center text-zinc-600">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div id="mmenu" class="hidden md:hidden px-8 py-4 border-t bg-white">
+            <div class="flex flex-col gap-y-1 text-sm">
+                <a href="#work" class="py-2.5 px-1">Selected Work</a>
+                <a href="#services" class="py-2.5 px-1">Services</a>
+                <a href="#process" class="py-2.5 px-1">Process</a>
+                <a href="#about" class="py-2.5 px-1">About</a>
+                <a href="#contact" class="mt-3 block text-center bg-zinc-900 text-white py-2.5 rounded-3xl font-semibold">Book intro call</a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- HERO -->
+    <header class="pt-16 md:pt-20 pb-12 bg-white border-b">
+        <div class="max-w-screen-xl mx-auto px-8">
+            <div class="max-w-2xl">
+                <div class="inline-block px-3.5 py-1 text-xs font-semibold rounded-3xl bg-zinc-100 text-zinc-500 mb-5">OPEN TO SELECT 2026 PROJECTS</div>
+                
+                <h1 class="font-display text-7xl md:text-[5.25rem] tracking-[-3.5px] leading-[0.95] font-semibold">
+                    I design digital<br>products people love.
+                </h1>
+                
+                <p class="mt-6 max-w-md text-xl text-zinc-600">
+                    Product designer and creative developer helping startups and scale-ups ship beautiful, high-impact experiences.
+                </p>
+                
+                <div class="mt-8 flex items-center gap-3">
+                    <a href="#contact" class="px-7 h-12 inline-flex items-center bg-zinc-900 text-white font-semibold rounded-3xl text-sm active:scale-[0.985]">Let's work together</a>
+                    <a href="#work" class="px-6 h-12 inline-flex items-center font-semibold text-sm border rounded-3xl hover:bg-white">See my work</a>
+                </div>
+                
+                <div class="mt-9 flex items-center gap-5 text-xs">
+                    <div class="flex items-center gap-2">
+                        <div class="px-3 py-1 bg-white border rounded-2xl">Ex Linear</div>
+                        <div class="px-3 py-1 bg-white border rounded-2xl">Ex Vercel</div>
+                    </div>
+                    <div class="hidden sm:block text-zinc-400">Currently in SF / Remote</div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- STATS / TRUST -->
+    <div class="max-w-screen-xl mx-auto px-8 py-8 border-b flex flex-wrap items-center gap-x-10 gap-y-2 text-sm">
+        <div><span class="font-semibold">60+</span> products shipped</div>
+        <div><span class="font-semibold">14</span> startups funded after working together</div>
+        <div><span class="font-semibold">4.9/5</span> average client rating</div>
+    </div>
+    
+    <!-- SELECTED WORK -->
+    <div id="work" class="max-w-screen-xl mx-auto px-8 py-14">
+        <div class="flex justify-between items-baseline mb-7">
+            <div>
+                <div class="font-semibold text-xs text-zinc-400 tracking-[1.5px]">FEATURED PROJECTS</div>
+                <h2 class="font-display text-5xl tracking-tighter">Selected work</h2>
+            </div>
+            <a href="#" class="hidden md:block text-sm font-semibold">View full case studies →</a>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-5">
+            <!-- Project 1 -->
+            <div class="work-card bg-white border border-zinc-200 rounded-3xl overflow-hidden group">
+                <div class="h-60 bg-zinc-900 relative flex items-center justify-center overflow-hidden">
+                    <div class="text-center text-white">
+                        <div class="font-display text-4xl tracking-tighter mb-1">Arc</div>
+                        <div class="text-xs text-white/60">Financial OS for startups</div>
+                    </div>
+                    <div class="absolute top-4 right-4 pill text-zinc-600">2025</div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <div class="font-semibold">Arc — Banking + Spend for startups</div>
+                            <div class="text-xs text-zinc-500 mt-px">Design systems, dashboard, marketing site</div>
+                        </div>
+                        <div class="text-emerald-600 text-xs font-semibold">+340% signups</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="work-card bg-white border border-zinc-200 rounded-3xl overflow-hidden group">
+                <div class="h-60 bg-gradient-to-br from-violet-500 to-fuchsia-600 relative flex items-center justify-center overflow-hidden">
+                    <div class="text-center text-white">
+                        <div class="font-display text-4xl tracking-tighter mb-1">Lumina</div>
+                        <div class="text-xs text-white/70">AI design tool</div>
+                    </div>
+                    <div class="absolute top-4 right-4 pill bg-white/90 text-zinc-800">2025</div>
+                </div>
+                <div class="p-6">
+                    <div>
+                        <div class="font-semibold">Lumina — AI-native design platform</div>
+                        <div class="text-xs text-zinc-500 mt-px">End-to-end product design, onboarding, website</div>
+                    </div>
+                    <div class="text-xs text-violet-600 font-semibold mt-1">Acquired by Figma (2025)</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="mt-5 text-xs text-center md:text-left text-zinc-400">+ 50 more projects across SaaS, consumer, and developer tools. Full portfolio on request.</div>
+    </div>
+    
+    <!-- SERVICES -->
+    <div id="services" class="bg-white border-y py-14">
+        <div class="max-w-screen-xl mx-auto px-8">
+            <h2 class="font-display text-5xl tracking-tighter mb-8">How I can help</h2>
+            
+            <div class="grid md:grid-cols-3 gap-5">
+                <div class="p-7 border rounded-3xl">
+                    <div class="font-semibold text-xl">Product Design</div>
+                    <ul class="mt-5 space-y-1.5 text-sm text-zinc-600">
+                        <li>• End-to-end product design (web + mobile)</li>
+                        <li>• Design systems &amp; component libraries</li>
+                        <li>• UX audits + conversion optimization</li>
+                        <li>• Prototyping &amp; user testing</li>
+                    </ul>
+                    <div class="text-xs font-medium text-zinc-400 mt-6">Starting at $8,500 / project</div>
+                </div>
+                
+                <div class="p-7 border rounded-3xl">
+                    <div class="font-semibold text-xl">Website &amp; Marketing</div>
+                    <ul class="mt-5 space-y-1.5 text-sm text-zinc-600">
+                        <li>• High-converting landing pages &amp; sites</li>
+                        <li>• Framer / Webflow / Next.js builds</li>
+                        <li>• Brand + visual identity systems</li>
+                        <li>• Growth experiments &amp; A/B testing</li>
+                    </ul>
+                    <div class="text-xs font-medium text-zinc-400 mt-6">Starting at $4,200 / project</div>
+                </div>
+                
+                <div class="p-7 border rounded-3xl">
+                    <div class="font-semibold text-xl">Creative Development</div>
+                    <ul class="mt-5 space-y-1.5 text-sm text-zinc-600">
+                        <li>• Custom interactive web experiences</li>
+                        <li>• Design-to-code handoff (pixel perfect)</li>
+                        <li>• Marketing site rebuilds &amp; redesigns</li>
+                        <li>• Design engineering consulting</li>
+                    </ul>
+                    <div class="text-xs font-medium text-zinc-400 mt-6">Starting at $6,800 / engagement</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- PROCESS -->
+    <div id="process" class="max-w-screen-xl mx-auto px-8 py-16">
+        <div class="max-w-xl mb-9">
+            <div class="text-xs font-semibold tracking-widest text-zinc-400">HOW WE WORK TOGETHER</div>
+            <h2 class="font-display text-5xl tracking-tighter mt-1">Simple, transparent, and fast.</h2>
+        </div>
+        
+        <div class="space-y-4 max-w-2xl">
+            <div class="flex gap-6">
+                <div class="font-mono text-xs w-6 shrink-0 text-right text-zinc-400 pt-1">01</div>
+                <div>
+                    <div class="font-semibold">Discovery &amp; Strategy Call (45 min)</div>
+                    <div class="text-sm text-zinc-600">Understand goals, constraints, users, and success metrics. I’ll send a clear proposal within 48 hours.</div>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <div class="font-mono text-xs w-6 shrink-0 text-right text-zinc-400 pt-1">02</div>
+                <div>
+                    <div class="font-semibold">Design &amp; Exploration Sprint</div>
+                    <div class="text-sm text-zinc-600">Rapid exploration → high-fidelity designs → feedback loops. You see progress every few days.</div>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <div class="font-mono text-xs w-6 shrink-0 text-right text-zinc-400 pt-1">03</div>
+                <div>
+                    <div class="font-semibold">Build + Handoff</div>
+                    <div class="text-sm text-zinc-600">Production-ready code or polished Figma files. I stay involved through launch and iteration.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ABOUT + TESTIMONIALS -->
+    <div id="about" class="bg-white border-t py-14">
+        <div class="max-w-screen-xl mx-auto px-8 grid md:grid-cols-12 gap-x-12">
+            <div class="md:col-span-5">
+                <div class="font-semibold text-xl tracking-tight">About me</div>
+                <div class="prose text-sm text-zinc-600 mt-4">
+                    I'm a product designer and frontend engineer with 9 years of experience building products used by millions. 
+                    Previously led design at two high-growth startups (acquired). I care deeply about craft, speed, and outcomes.
+                </div>
+                
+                <div class="mt-7">
+                    <a href="#" class="text-sm font-medium underline">Download full résumé (PDF)</a>
+                </div>
+            </div>
+            
+            <div class="md:col-span-7 mt-10 md:mt-0">
+                <div class="text-sm font-semibold text-zinc-400 mb-3">KIND WORDS</div>
+                <div class="space-y-6 text-sm">
+                    <div>“Alex completely transformed how our users experience our product. Best designer I’ve ever worked with.” <span class="font-medium text-zinc-500">— Jordan, CEO @ Ramp</span></div>
+                    <div>“Shipped our new marketing site + design system in 3 weeks. The quality and attention to detail was insane.” <span class="font-medium text-zinc-500">— Priya, Head of Marketing @ Linear</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- CONTACT / FINAL CTA -->
+    <div id="contact" class="max-w-screen-xl mx-auto px-8 py-16 border-t">
+        <div class="max-w-xl mx-auto text-center">
+            <h2 class="font-display text-5xl tracking-tighter">Let’s build something great together.</h2>
+            <p class="mt-3 text-zinc-600">I’m currently booking projects for Q2–Q3 2026. Limited spots available.</p>
+        </div>
+        
+        <div class="max-w-md mx-auto mt-8">
+            <div class="bg-white border p-7 rounded-3xl">
+                <form onsubmit="submitForm(event)">
+                    <div class="space-y-4">
+                        <input type="text" placeholder="Your name" class="w-full border px-4 h-11 rounded-2xl text-sm" required>
+                        <input type="email" placeholder="Work email" class="w-full border px-4 h-11 rounded-2xl text-sm" required>
+                        <input type="text" placeholder="Company or project" class="w-full border px-4 h-11 rounded-2xl text-sm">
+                        <textarea placeholder="Tell me a bit about the project..." rows="3" class="w-full border px-4 py-3 rounded-2xl text-sm" required></textarea>
+                    </div>
+                    <button class="mt-5 w-full h-11 bg-zinc-900 text-white font-semibold rounded-3xl text-sm">Send request</button>
+                </form>
+                <div class="text-[10px] text-center text-zinc-400 mt-3">I typically reply within 1–2 business days.</div>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="text-xs text-center py-8 text-zinc-400 border-t">© Alex Rivera. Available for select projects worldwide.</footer>
+    
+    <script>
+        function init() {
+            const nav = document.getElementById('nav');
+            const mbtn = document.getElementById('mbtn');
+            const mmenu = document.getElementById('mmenu');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 8) nav.classList.add('nav-scrolled', 'shadow-sm');
+                else nav.classList.remove('nav-scrolled', 'shadow-sm');
+            });
+            
+            if (mbtn && mmenu) {
+                mbtn.addEventListener('click', () => {
+                    mmenu.classList.toggle('hidden');
+                });
+                mmenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mmenu.classList.add('hidden')));
+            }
+            
+            // Smooth scroll
+            document.querySelectorAll('a[href^="#"]').forEach(a => {
+                a.addEventListener('click', function(e) {
+                    const t = document.querySelector(this.getAttribute('href'));
+                    if (t) { e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
+                });
+            });
+            
+            console.log('%c[Portfolio Template] Clean freelancer / agency site ready.', 'color:#71717a');
+        }
+        
+        function submitForm(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const orig = btn.textContent;
+            btn.textContent = 'Sending...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.textContent = 'Request received ✓';
+                setTimeout(() => {
+                    e.target.reset();
+                    btn.textContent = orig;
+                    btn.disabled = false;
+                    alert('Thank you! This is a demo form. In production connect to Formspree, Tally, or your email service.');
+                }, 1400);
+            }, 900);
+        }
+        
+        window.onload = init;
+    </script>
+</body>
+</html>
